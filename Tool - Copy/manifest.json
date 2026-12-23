@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "Random Number",
+  "version": "1.0",
+  "description": "Generate a random number 1 to 100.",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "{NOT-SHARING-UUID}",
+      "data_collection_permissions": {
+        "required": ["none"]
+      }
+    }
+  },
+  "action": {
+    "default_popup": "generator.html"
+  }
+}
